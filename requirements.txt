@@ -1,0 +1,9 @@
+numpy
+pandas
+tensorflow
+tensorboard
+scikit-learn
+matplotlib
+streamlit
+scikeras
+nltk
